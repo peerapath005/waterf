@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "water-4a945",
+          "appId": "1:460516807549:android:8780f999e5b847676c3214",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "water-4a945",
+          "configurations": {
+            "android": "1:460516807549:android:8780f999e5b847676c3214",
+            "ios": "1:460516807549:ios:0abd2d34f4f102296c3214",
+            "web": "1:460516807549:web:091b10456e4bc5b26c3214"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

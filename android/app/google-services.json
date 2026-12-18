@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460516807549",
+    "project_id": "water-4a945",
+    "storage_bucket": "water-4a945.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460516807549:android:8780f999e5b847676c3214",
+        "android_client_info": {
+          "package_name": "com.example.hydroflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLFVWwgCNUwI47VWGN85-YGyImv6nmwDY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
